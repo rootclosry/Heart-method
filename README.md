@@ -2,6 +2,9 @@
 You could do this for your partner or the person you’re seeing; it would at least make them a little happy. D
 
 
+
+Coddes by:closry
+
 import math
 import turtle
 def xt(t):
@@ -19,3 +22,4 @@ for i in range (2550):
     t.goto((xt(i)*20, yt(i)*20))
     t.pencolor('pink')
     t.goto(0, 0)
+    
